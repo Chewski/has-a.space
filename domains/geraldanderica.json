@@ -1,0 +1,10 @@
+{
+    "owner": {
+        "username": "Chewski",
+        "email": "chewaw00@gmail.com"
+    },
+    "records": {
+        "CNAME": "custom-domains.chatgpt.site"
+    },
+    "proxied": false
+}
